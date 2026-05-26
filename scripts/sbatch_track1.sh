@@ -31,7 +31,7 @@ export OMP_PROC_BIND=false
 export KMP_AFFINITY=disabled
 ulimit -u 65535 2>/dev/null || true
 
-JSON_PATH="dataset/IPVG2026-Test-Track1-standin.json"
+JSON_PATH="dataset/IPVG2026_standin_track1.json"
 
 # ================= Parallel inference (4 GPUs) =================
 echo "Starting GPU 0 task (id001-id050)..."

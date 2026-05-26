@@ -14,7 +14,7 @@ parser.add_argument(
 parser.add_argument(
     "--output_video_dir",
     type=str,
-    default=os.path.join(ROOT, "dataset/IPVG2026-Test-Track1-standin-outputs"),
+    default=os.path.join(ROOT, "dataset/IPVG2026_standin_track1_outputs"),
     help="Directory where generated videos will be saved",
 )
 parser.add_argument(
@@ -26,7 +26,7 @@ parser.add_argument(
 parser.add_argument(
     "--output_json",
     type=str,
-    default=os.path.join(ROOT, "dataset/IPVG2026-Test-Track1-standin.json"),
+    default=os.path.join(ROOT, "dataset/IPVG2026_standin_track1.json"),
     help="Output JSON path",
 )
 args = parser.parse_args()
