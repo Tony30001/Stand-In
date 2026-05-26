@@ -85,7 +85,7 @@ args = parser.parse_args()
 face_processor = FaceProcessor(antelopv2_path=args.antelopv2_path)
 ip_image = face_processor.process(args.ip_image)
 
-pipe = load_wan_pipe(base_path=args.vace_path, use_vace=True, torch_dtype=torch.bfloat16)
+pipe = load_wan_pipe(wan_version='2.1' , base_path=args.vace_path, use_vace=True, torch_dtype=torch.bfloat16)
 
 set_stand_in(
     pipe,
