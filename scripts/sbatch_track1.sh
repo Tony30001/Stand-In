@@ -39,14 +39,14 @@ CUDA_VISIBLE_DEVICES=0 python infer_batch_high_resolution.py \
     --json_path "$JSON_PATH" \
     --start_id id001 \
     --end_id   id050 \
-    --wan_version "2.1" \
-    --base_path "checkpoints/Wan2.1/t2v" \
+    --wan_version "2.2" \
+    --base_path "checkpoints/Wan2.2-T2V-A14B" \
     --stand_in_path "checkpoints/Stand-In/" \
     --antelopv2_path "checkpoints/antelopev2" \
     --num_frames 81 \
     --fps 16 \
     --seed 42 \
-    --num_inference_steps 20 \
+    --num_inference_steps 40 \
     --quality 9 &
 sleep 10
 
@@ -55,14 +55,14 @@ CUDA_VISIBLE_DEVICES=1 python infer_batch_high_resolution.py \
     --json_path "$JSON_PATH" \
     --start_id id051 \
     --end_id   id100 \
-    --wan_version "2.1" \
-    --base_path "checkpoints/Wan2.1/t2v" \
+    --wan_version "2.2" \
+    --base_path "checkpoints/Wan2.2-T2V-A14B" \
     --stand_in_path "checkpoints/Stand-In/" \
     --antelopv2_path "checkpoints/antelopev2" \
     --num_frames 81 \
     --fps 16 \
     --seed 42 \
-    --num_inference_steps 20 \
+    --num_inference_steps 40 \
     --quality 9 &
 sleep 10
 
@@ -71,14 +71,14 @@ CUDA_VISIBLE_DEVICES=2 python infer_batch_high_resolution.py \
     --json_path "$JSON_PATH" \
     --start_id id101 \
     --end_id   id150 \
-    --wan_version "2.1" \
-    --base_path "checkpoints/Wan2.1/t2v" \
+    --wan_version "2.2" \
+    --base_path "checkpoints/Wan2.2-T2V-A14B" \
     --stand_in_path "checkpoints/Stand-In/" \
     --antelopv2_path "checkpoints/antelopev2" \
     --num_frames 81 \
     --fps 16 \
     --seed 42 \
-    --num_inference_steps 20 \
+    --num_inference_steps 40 \
     --quality 9 &
 sleep 10
 
@@ -87,14 +87,14 @@ CUDA_VISIBLE_DEVICES=3 python infer_batch_high_resolution.py \
     --json_path "$JSON_PATH" \
     --start_id id151 \
     --end_id   id200 \
-    --wan_version "2.1" \
-    --base_path "checkpoints/Wan2.1/t2v" \
+    --wan_version "2.2" \
+    --base_path "checkpoints/Wan2.2-T2V-A14B" \
     --stand_in_path "checkpoints/Stand-In/" \
     --antelopv2_path "checkpoints/antelopev2" \
     --num_frames 81 \
     --fps 16 \
     --seed 42 \
-    --num_inference_steps 20 \
+    --num_inference_steps 40 \
     --quality 9 &
 
 echo "All 4 tasks submitted, waiting for completion..."
