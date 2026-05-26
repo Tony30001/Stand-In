@@ -37,16 +37,15 @@ with open(args.input_json, "r", encoding="utf-8") as f:
 new_data = []
 missing = []
 for item in data:
-    id_index = item["id_index"]
+    # img field: "test_track1/final/images/id001.webp"
+    img_filename = os.path.basename(item["img"])          # id001.webp
+    id_index = os.path.splitext(img_filename)[0]          # id001
 
-    # ref image: images/id001.webp
-    ref_img_path = os.path.join(args.images_dir, f"{id_index}.webp")
+    ref_img_path = os.path.join(args.images_dir, img_filename)
     if not os.path.exists(ref_img_path):
         missing.append(ref_img_path)
 
-    # output video: keep original filename, redirect to new dir
-    video_filename = os.path.basename(item["video_path"])
-    video_path = os.path.join(args.output_video_dir, video_filename)
+    video_path = os.path.join(args.output_video_dir, f"{id_index}.mp4")
 
     new_data.append({
         "id_index": id_index,
